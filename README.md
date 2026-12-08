@@ -7,11 +7,13 @@ Requires: `git`, `bun`. Never npm/npx.
 ## Install
 
 ```
-/plugin marketplace add rockberpro/audit      # or a local path
+/plugin marketplace add rockberpro-labs/audit      # or a local path
 /plugin install audit@rockberpro-audit
 ```
 
-Dev: `claude --plugin-dir /path/to/audit`
+Source: https://github.com/rockberpro-labs/audit
+
+Dev: `git clone https://github.com/rockberpro-labs/audit && claude --plugin-dir ./audit`
 
 ## Use
 
