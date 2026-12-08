@@ -1,0 +1,6 @@
+{
+  "name": "audit",
+  "version": "0.1.0",
+  "description": "Chief-engineer PR triage: deterministic fact collection, risk snippets with insights, hard-invariant checks, batch slips.",
+  "skills": "./skills"
+}

@@ -1,0 +1,2 @@
+<html><? if ($x): ?><?= $y ?><? endif; ?>
+<?php $z = $a?->b; function foo(){}

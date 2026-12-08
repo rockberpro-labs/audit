@@ -1,0 +1,11 @@
+{
+  "name": "rockberpro-audit",
+  "owner": { "name": "rockberpro" },
+  "plugins": [
+    {
+      "name": "audit",
+      "source": "./",
+      "description": "Chief-engineer PR triage with risk snippets and directed audit."
+    }
+  ]
+}
