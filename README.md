@@ -8,7 +8,7 @@ Requires: `git`, `bun`. Never npm/npx.
 
 ```
 /plugin marketplace add https://github.com/rockberpro-labs/audit.git      # or a local path
-/plugin install audit@rockberpro-audit
+/plugin install audit@rockberpro-labs
 ```
 
 Source: https://github.com/rockberpro-labs/audit
